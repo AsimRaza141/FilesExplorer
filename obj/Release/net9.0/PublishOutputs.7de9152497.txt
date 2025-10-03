@@ -1,0 +1,7 @@
+D:\FileExplorerApp\obj\Release\net9.0\PubTmp\Out\FileExplorerApp.exe
+D:\FileExplorerApp\obj\Release\net9.0\PubTmp\Out\appsettings.Development.json
+D:\FileExplorerApp\obj\Release\net9.0\PubTmp\Out\appsettings.json
+D:\FileExplorerApp\obj\Release\net9.0\PubTmp\Out\FileExplorerApp.dll
+D:\FileExplorerApp\obj\Release\net9.0\PubTmp\Out\FileExplorerApp.deps.json
+D:\FileExplorerApp\obj\Release\net9.0\PubTmp\Out\FileExplorerApp.runtimeconfig.json
+D:\FileExplorerApp\obj\Release\net9.0\PubTmp\Out\FileExplorerApp.pdb
